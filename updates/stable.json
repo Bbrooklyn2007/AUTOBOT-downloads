@@ -1,0 +1,25 @@
+{
+  "payload": {
+    "schema": 1,
+    "version": "0.15.3",
+    "notes": "Redesigned Copy Trader, one-click update support, Windows startup compatibility and AUTOBOT icon fixes. Windows installation/startup checked by the owner; Mac hardware installation testing remains pending.",
+    "artifacts": {
+      "mac-arm64": {
+        "url": "https://github.com/Bbrooklyn2007/AUTOBOT-downloads/releases/download/v0.15.3/AUTOBOT-Mac-arm64.dmg",
+        "sha256": "e63663a16d7a38b1f884ed5017288552dbc375a4c5f7a7ea1e585ba32d99d7ec",
+        "size": 59905587
+      },
+      "mac-x86_64": {
+        "url": "https://github.com/Bbrooklyn2007/AUTOBOT-downloads/releases/download/v0.15.3/AUTOBOT-Mac-x86_64.dmg",
+        "sha256": "9c80424346858ddd939f6d147df354885936e0b59902764e2a0efc7ecd715ea7",
+        "size": 63784749
+      },
+      "windows-x64": {
+        "url": "https://github.com/Bbrooklyn2007/AUTOBOT-downloads/releases/download/v0.15.3/AUTOBOT-Setup.exe",
+        "sha256": "2a582ee5e36b35efb31c3131d0f72b86df8244477e8358773c7f3ca903c44f07",
+        "size": 45574856
+      }
+    }
+  },
+  "signature": "j7CTlYmNbvscazkS2BDxXQ+mtOYOWABD5kyj/npeLOKJSEEVmE21Ea1VKmXzAJyToiUtgG7ccQ4137/eYknKCA=="
+}
