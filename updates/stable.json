@@ -1,25 +1,25 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.15.3",
-    "notes": "Redesigned Copy Trader, one-click update support, Windows startup compatibility and AUTOBOT icon fixes. Windows installation/startup checked by the owner; Mac hardware installation testing remains pending.",
+    "version": "0.17.1",
+    "notes": "Cleaner Journal, Broker, Analytics, Settings and Copy Trader pages; dashboard readiness, setup guide and contextual help. Fixes clipped help popups with resizable, wrapping and scrollable explanations. Your existing per-user settings and journal are retained.",
     "artifacts": {
+      "windows-x64": {
+        "url": "https://github.com/Bbrooklyn2007/AUTOBOT-downloads/releases/download/v0.17.1/AUTOBOT-Setup.exe",
+        "sha256": "8953e756256aff6aab7e60fdf57c164e55ae5d91767ddd5c60098d31b68c7aee",
+        "size": 45600429
+      },
       "mac-arm64": {
-        "url": "https://github.com/Bbrooklyn2007/AUTOBOT-downloads/releases/download/v0.15.3/AUTOBOT-Mac-arm64.dmg",
-        "sha256": "e63663a16d7a38b1f884ed5017288552dbc375a4c5f7a7ea1e585ba32d99d7ec",
-        "size": 59905587
+        "url": "https://github.com/Bbrooklyn2007/AUTOBOT-downloads/releases/download/v0.17.1/AUTOBOT-Mac-arm64.dmg",
+        "sha256": "d32799d524db14c963e17188f3853a55be4a6d8fedaabc771c5d03e1e161d4f6",
+        "size": 59909908
       },
       "mac-x86_64": {
-        "url": "https://github.com/Bbrooklyn2007/AUTOBOT-downloads/releases/download/v0.15.3/AUTOBOT-Mac-x86_64.dmg",
-        "sha256": "9c80424346858ddd939f6d147df354885936e0b59902764e2a0efc7ecd715ea7",
-        "size": 63784749
-      },
-      "windows-x64": {
-        "url": "https://github.com/Bbrooklyn2007/AUTOBOT-downloads/releases/download/v0.15.3/AUTOBOT-Setup.exe",
-        "sha256": "2a582ee5e36b35efb31c3131d0f72b86df8244477e8358773c7f3ca903c44f07",
-        "size": 45574856
+        "url": "https://github.com/Bbrooklyn2007/AUTOBOT-downloads/releases/download/v0.17.1/AUTOBOT-Mac-x86_64.dmg",
+        "sha256": "e217e185ca6463360cd12436b60120e9b897c10a53e03d80a0e5f7c6f5edf2a7",
+        "size": 63774787
       }
     }
   },
-  "signature": "j7CTlYmNbvscazkS2BDxXQ+mtOYOWABD5kyj/npeLOKJSEEVmE21Ea1VKmXzAJyToiUtgG7ccQ4137/eYknKCA=="
+  "signature": "qqabe1k7DvnI9M3C4rOXQi6rN58scO/YRIN0Pqmk8bh3Yo4//n5VRFBQyEajsUum0c6aymQECJMhvnVvwfZcAA=="
 }
