@@ -1,25 +1,25 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.18.4",
-    "notes": "Corrective update: install 0.18.4 before enabling FOLLOW. Fixes wrapped ProjectX user events reaching the scoped cancellation observer, opening fill handler and account-activity checks. Preserves the 09:29:59.000 ET local request target, 09:29:55 preparation, 7-point offsets and daily/calendar checks. Entry stops can fill before 09:30 and are not native OCO; broker/cancellation timing is not guaranteed.",
+    "version": "0.18.5",
+    "notes": "Fixes connection test price selection when bid/ask quotes have lastPrice=None. Uses the separate actual trade feed with contract and freshness checks. Retains the wrapped order-event correction from 0.18.4. Preserves the 09:29:59.000 ET local request target, 09:29:55 preparation, 7-point offsets and daily/calendar checks. Entry stops can fill before 09:30 and are not native OCO; broker/cancellation timing is not guaranteed.",
     "artifacts": {
       "windows-x64": {
-        "url": "https://github.com/Bbrooklyn2007/AUTOBOT-downloads/releases/download/v0.18.4/AUTOBOT-Setup.exe",
-        "sha256": "fda969b07bacd1bd85ac116163660f3db66bf48afe6554d784f7de6de02fe847",
-        "size": 45628387
+        "url": "https://github.com/Bbrooklyn2007/AUTOBOT-downloads/releases/download/v0.18.5/AUTOBOT-Setup.exe",
+        "sha256": "480038a534758bd84bc02947370db9187b5d9bb49885a7ec5b0d488e5d62a21d",
+        "size": 45632830
       },
       "mac-arm64": {
-        "url": "https://github.com/Bbrooklyn2007/AUTOBOT-downloads/releases/download/v0.18.4/AUTOBOT-Mac-arm64.dmg",
-        "sha256": "94b8fb1016fbc7e0309a6a21e0d02f3e7f866c02d5e92922914890f78a6443c0",
-        "size": 59935047
+        "url": "https://github.com/Bbrooklyn2007/AUTOBOT-downloads/releases/download/v0.18.5/AUTOBOT-Mac-arm64.dmg",
+        "sha256": "f7f3f583fa6dcc6dc253a1a009841c360400b98e170205b9c99b61f902d4f351",
+        "size": 59936419
       },
       "mac-x86_64": {
-        "url": "https://github.com/Bbrooklyn2007/AUTOBOT-downloads/releases/download/v0.18.4/AUTOBOT-Mac-x86_64.dmg",
-        "sha256": "97689349b42c5a7863e9c3fac7528683986f9e52e5359dbc15096c088ed6c397",
-        "size": 63773743
+        "url": "https://github.com/Bbrooklyn2007/AUTOBOT-downloads/releases/download/v0.18.5/AUTOBOT-Mac-x86_64.dmg",
+        "sha256": "aecb8ffa8512c4c8599aec448a8b5d49043f860208924c3294b30495f4198ab9",
+        "size": 63774735
       }
     }
   },
-  "signature": "z+XLkfhnl5LdenzjquY/WIOLiPuv+MIQ7aia/soYdBtt4eXRVi6xZ+YwjddKigMdEUs0hI0Ko+VwzT7yKMO2Cg=="
+  "signature": "o1lFXxI1GQqKsS88NoAR1JpXgKDolFXWEJF3T1Hoq0R+GB/8+oVhgKtaZiRe1KOmDCmn/Ux+b54ZM2TML1VGDw=="
 }
